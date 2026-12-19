@@ -2,7 +2,7 @@ import { z } from "zod";
 import { intent, understand, generate, engine, type Intent } from "./intent";
 import { clean, findPlaces, type Loader, type Location } from "./search";
 import { fail } from "./auth";
-import { one } from "./db";
+import { cachedValue } from "./db";
 const point = z.object({
   name: z.string().max(300),
   lat: z.number().min(-90).max(90),
@@ -109,10 +109,7 @@ export async function interpret(body: unknown, get: Loader) {
   ) {
     const id = z.object({ routeId: z.uuid() }).safeParse(body);
     const hit = id.success
-      ? await one("select body from cache where id=$1 and expires>$2", [
-          id.data.routeId,
-          Date.now(),
-        ])
+      ? await cachedValue(id.data.routeId)
       : null;
     const r = hit?.body;
     const data = r?.distance
@@ -488,5 +485,7 @@ export function checkedQuestion(q: unknown) {
     fail("Please shorten the question.");
   return q;
 }
+
+
 
 

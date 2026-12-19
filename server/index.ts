@@ -8,7 +8,7 @@ import { z } from "zod";
 import { randomUUID, randomBytes, createHash } from "node:crypto";
 import sharp from "sharp";
 import { readFileSync, existsSync } from "node:fs";
-import { sql, one, placeFields, cleanup } from "./db";
+import { sql, one, placeFields, cleanup,preview } from "./db";
 import { auth, identity, required, local, fail, mac } from "./auth";
 import { geo, plan, point } from "./geo";
 const app = express(),
@@ -27,7 +27,7 @@ const allowed = [
 ];
 if (process.env.RENDER === "true") app.set("trust proxy", 1);
 app.get("/healthz", async (_req, res) => {
-  await one("select 1");
+  if(!preview)await one("select 1");
   res.json({ ok: true, commit: process.env.RENDER_GIT_COMMIT?.slice(0, 12) });
 });
 app.use(
@@ -82,7 +82,7 @@ if (process.env.GUEST_ONLY === "1")
 else api.use("/auth", auth);
 api.use(geo);
 api.get("/session", (_req, res) => res.json(res.locals.user || null));
-api.get("/shared/:secret", async (req, res) => {
+api.get("/shared/:secret", async (req, res) => {if(preview)fail("Sharing is not enabled on this preview",404);
   const r = await one("select body from trips where share=$1 and until>$2", [
     mac(req.params.secret),
     Date.now(),
@@ -91,7 +91,7 @@ api.get("/shared/:secret", async (req, res) => {
   res.json({ ...r.body, reminder: undefined });
 });
 const pid = z.string().regex(/^(node|way|relation)\/\d+$/);
-api.get("/reviews", async (req, res) => {
+api.get("/reviews", async (req, res) => {if(preview){res.json([]);return}
   res.json(
     await sql(
       "select id,stars,body,photo,status,added,(select count(*) from votes where rid=r.id) helpful from reviews r where pid=$1 and (status='published' or uid=$2) order by added desc limit 25",
@@ -325,3 +325,5 @@ if (local)
   app
     .listen(port, "::1")
     .on("error", () => console.warn("IPv6 loopback unavailable"));
+
+

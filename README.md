@@ -1,6 +1,6 @@
 # Travel Genie · India
 
-Plan Indian routes in chat, clarify endpoints, find places along the way and explore nearby attractions. The free public preview runs Express with ephemeral embedded PostgreSQL/PostGIS. It is guest-only. Optional hosted inference requires LLM_API_KEY. The local desktop language model stays on the developer machine. Use ./Start-Genie.ps1 -Setup instead of npm start after npm ci and npm run build to download and start the optional local Qwen model on Windows. It uses about 2.53 GB of downloads. Use -Cpu for CPU inference. The mobile client connects to the same service as the web app.
+Plan Indian routes in chat, clarify endpoints, find places along the way and explore nearby attractions. The [free public preview](https://travel-genie-2528.onrender.com) runs Express with an in-memory place index. Local development supports PostgreSQL/PostGIS. [Download the signed Android app](https://travel-genie-2528.onrender.com/TravelGenie.apk). The release signing key stays outside this repository. It is guest-only. Optional hosted inference requires LLM_API_KEY. The local desktop language model stays on the developer machine. Use ./Start-Genie.ps1 -Setup instead of npm start after npm ci and npm run build to download and start the optional local Qwen model on Windows. It uses about 2.53 GB of downloads. Use -Cpu for CPU inference. The mobile client connects to the same service as the web app.
 
 The India search index is derived from [GeoNames cities500](https://download.geonames.org/export/dump/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The index is filtered to populated places in India and includes alternate names and coordinates. Additional OpenStreetMap snapshots for Jaipur and the Mumbai–Pune corridor are distributed under [ODbL](https://www.openstreetmap.org/copyright). See docs/Data.md for attribution.
 
@@ -78,5 +78,7 @@ npx lighthouse http://localhost:4317 --only-categories=performance,accessibility
 ~~~
 
 The E2E test takes desktop and phone screenshots in docs/checkpoint. It deliberately simulates disconnection, so network failures during that stage are expected. The browser download test requires the signed file in mobile. The source archive includes that file. View docs/Checkpoint2.md for tested scope, limitations and differences from the proposed design. The original Phase 1 documents describe intended behavior, not a claim that all production requirements are implemented.
+
+
 
 

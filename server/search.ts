@@ -1,5 +1,5 @@
 import { readFileSync } from "node:fs";
-import { sql, placeFields } from "./db";
+import { sql, placeFields,preview } from "./db";
 type Entry = [number, string, string, number, number, number, string[]];
 export type Location = { name: string; lat: number; lon: number };
 export type Hit = Location & {
@@ -174,7 +174,7 @@ export async function findPlaces(query: string, get: Loader, online = true) {
   const q = clean(query),
     list = localities(q);
   if (q.length < 2) return [];
-  const rows = await sql(
+  const rows=preview?preview.search(q):await sql(
     "select " +
       placeFields +
       " from places p where position(lower($1) in lower(name))>0 or position(lower($1) in lower(tags::text))>0 order by (lower(name)=lower($1)) desc,length(name) limit 25",
@@ -240,3 +240,5 @@ export async function findPlaces(query: string, get: Loader, online = true) {
   }
   return sorted.slice(0, 10);
 }
+
+

@@ -153,10 +153,10 @@ export function fallback(message: string) {
       /(?:^|\s)(?:from|start at)\s+(.+?)\s+(?:to|towards|until)\s+(.+)/i,
     ) ||
     s.match(
-      /^(?:mujhe |मुझे )?(.+?)\s+(?:se|से)\s+(.+?)(?:\s+(?:tak|तक|jana|जाना|जाने|ka |का |चलना).*)?$/i,
+      /^(?:mujhe |मुझे )?(.+?)\s+(?:se|से)\s+(.+?)(?:\s+(?:tak|तक|jaana|jana|जाना|जाने|ka |का |चलना).*)?$/i,
     ) ||
     s.match(/^([^,]{2,45}?)\s+(?:to|→|->)\s+(.+)$/i);
-  const rev = s.match(/(?:reach|to|towards)\s+([^,]+?)\s+from\s+(.+)/i);
+  const rev = /\bfrom\b.*\bto\b/i.test(s)?null:s.match(/(?:reach|to|towards)\s+([^,]+?)\s+from\s+(.+)/i);
   const go = s.match(
     /\b(?:reach|visit|travel to|head to|go to|drive to|take me to|route to|get to|going to|trip to|navigate to|going towards)\s+(.+)/i,
   );
@@ -194,7 +194,7 @@ export function fallback(message: string) {
       Number(num) ||
       ["first", "second", "third", "fourth", "fifth"].indexOf(num) + 1;
   } else if (/near me|nearby|मेरे पास/.test(t)) a.action = "nearby";
-  else if (area && !/\bfrom\b/.test(t) && !via) {
+  else if (area && !/\bfrom\b|\bse\b| से /.test(t) && !via) {
     a.action = "area";
     a.area = area[1];
   } else if (go && !rev && !/\bfrom\b/i.test(s)) {

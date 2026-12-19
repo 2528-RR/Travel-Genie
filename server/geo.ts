@@ -1,3 +1,4 @@
+import {preview,cachedValue,remember} from "./db"
 import { interpret, recommend, exclusions, checkedQuestion } from "./guide";
 import { intent, engine, types } from "./intent";
 import { findPlaces } from "./search";
@@ -24,10 +25,7 @@ export const plan = z.object({
 const gates = new Map<string, number>();
 async function get(url: string, ttl = 86400, timeout = 8000) {
   const id = mac(url),
-    hit = await one("select body from cache where id=$1 and expires>$2", [
-      id,
-      Date.now(),
-    ]);
+    hit=await cachedValue(id);
   if (hit) return hit.body;
   const host = new URL(url).host;
   if (
@@ -50,10 +48,7 @@ async function get(url: string, ttl = 86400, timeout = 8000) {
   });
   if (!r.ok) throw Error("Provider unavailable");
   const obj = await r.json();
-  await sql(
-    "insert into cache values($1,$2,$3) on conflict(id) do update set body=excluded.body,expires=excluded.expires",
-    [id, JSON.stringify(obj), Date.now() + ttl * 1000],
-  );
+  await remember(id,obj,Date.now()+ttl*1000);
   return obj;
 }
 geo.get("/search", async (req, res) => {
@@ -115,11 +110,7 @@ geo.post("/routes", async (req, res) => {
         duration: r.duration,
         seed: fallback,
       };
-    await sql("insert into cache values($1,$2,$3)", [
-      id,
-      JSON.stringify(body),
-      Date.now() + 1800000,
-    ]);
+    await remember(id,body,Date.now()+1800000);
     result.push(body);
   }
   res.json(result);
@@ -162,10 +153,7 @@ async function retrieve(input: unknown, user: any, wait = false) {
       refresh: z.boolean().default(false),
     })
     .parse(input);
-  const cached = await one(
-    "select body from cache where id=$1 and expires>$2",
-    [routeId, Date.now()],
-  );
+  const cached=await cachedValue(routeId);
   if (!cached) fail("Recalculate the route to refresh this search.", 410);
   const { geometry, seed } = cached.body,
     area = geometry.type === "Point";
@@ -190,7 +178,7 @@ async function retrieve(input: unknown, user: any, wait = false) {
           ),
         ]);
   }
-  const rows = await sql(
+  const rows:any[]=preview?preview.around(geometry,radius):await sql(
     `with g as(select ST_SetSRID(ST_GeomFromGeoJSON($1::text),4326) shape),ratings as(select pid,avg(stars)::float stars,count(*)::int n from reviews where status='published' group by pid)
  select ${placeFields},ST_Distance(p.point,g.shape::geography) distance,case when GeometryType(shape)='POINT' then 0 else ST_LineLocatePoint(shape,p.point::geometry) end position,coalesce(n,0) n,stars,extract(epoch from (now()-seen))/86400 days from places p cross join g left join ratings on pid=p.id where ST_DWithin(p.point,shape::geography,$2) order by distance limit 3000`,
     [JSON.stringify(geometry), radius],
@@ -346,7 +334,7 @@ geo.get("/external-reviews", async (req, res) => {
     res.json(null);
     return;
   }
-  const p = await one(
+  const p = preview?preview.places.get(String(req.query.pid)):await one(
     "select " + placeFields + " from places p where p.id=$1",
     [z.string().max(90).parse(req.query.pid)],
   );
@@ -394,3 +382,5 @@ geo.get("/sources", (_req, res) =>
     guestOnly: process.env.GUEST_ONLY === "1",
   }),
 );
+
+
