@@ -1,0 +1,17 @@
+node_modules/
+.local/
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.pass
+*.apk*
+google-services.json
+web/dist/
+mobile/android/.gradle/
+mobile/android/**/build/
+mobile/android/local.properties
+mobile/android/app/src/main/assets/
+mobile/android/capacitor-cordova-android-plugins/
+*.log

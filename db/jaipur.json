@@ -1,0 +1,4560 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-19T06:56:50Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 566811593,
+  "lat": 26.9283920,
+  "lon": 75.7922242,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:postcode": "302016",
+    "breakfast": "buffet",
+    "check_date": "2024-12-15",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Umaid Bhawan",
+    "swimming_pool": "yes",
+    "tourism": "hotel",
+    "website": "https://www.umaidbhawan.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 566815520,
+  "lat": 26.9161855,
+  "lon": 75.8109776,
+  "tags": {
+    "amenity": "restaurant",
+    "diet:vegetarian": "only",
+    "name": "Natraj vegetarian Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 691257915,
+  "lat": 26.9298944,
+  "lon": 75.7879303,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "C-9",
+    "addr:street": "Sawai Jai Singh Highway",
+    "name": "Jasvilas",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 691261875,
+  "lat": 26.9106803,
+  "lon": 75.7985655,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Anokhi Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 957756723,
+  "lat": 26.9123920,
+  "lon": 75.7963460,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:full": "Devi Niketan,Near Chomu House Circle,Sardar Patel Road,Jaipur 302001India",
+    "email": "deviniketan@gmail.com",
+    "name": "Devi Niketan Heritage Hotel",
+    "phone": "+91 141 2370076",
+    "postal_code": "302001",
+    "source": "Yahoo",
+    "tourism": "hotel",
+    "website": "https://www.deviniketan.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 1443446287,
+  "lat": 26.9278442,
+  "lon": 75.7877823,
+  "tags": {
+    "addr:city": "Jaipur",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Shahpura House",
+    "smoking": "separated",
+    "stars": "5",
+    "tourism": "hotel",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1534472646,
+  "lat": 26.9251714,
+  "lon": 75.8015332,
+  "tags": {
+    "addr:city": "Jaipur",
+    "beds": "30",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Dera Rawatsar - Heritage Hotel",
+    "rooms": "15",
+    "stars": "3",
+    "tourism": "hotel",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1751113662,
+  "lat": 26.9163557,
+  "lon": 75.7955547,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:postcode": "302001",
+    "name": "Pearl Palace Hotel",
+    "source": "personal survey",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 1813448095,
+  "lat": 26.9284885,
+  "lon": 75.7981485,
+  "tags": {
+    "designation": "Inn",
+    "name": "Jaipur Inn",
+    "source": "www.jaipurinn.com",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2013611297,
+  "lat": 26.9199193,
+  "lon": 75.8003982,
+  "tags": {
+    "addr:city": "Jaipur",
+    "name": "Jwala Niketan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2072539801,
+  "lat": 26.9219552,
+  "lon": 75.7932865,
+  "tags": {
+    "addr:city": "Jaipur",
+    "name": "Devraj Niwas - Boutique Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2073268131,
+  "lat": 26.9229753,
+  "lon": 75.8048500,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "Sansar Chandra Rd, Shri Ram Colony, Sindhi Camp, Jaipur, Rajasthan 302001",
+    "name": "Alsisar's Haveli",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2075804495,
+  "lat": 26.9179313,
+  "lon": 75.7999767,
+  "tags": {
+    "name": "Hotel Om Tower",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2684721077,
+  "lat": 26.9108905,
+  "lon": 75.7889678,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:street": "Achrol House, Civil Lines",
+    "amenity": "restaurant",
+    "name": "Spice Court"
+  }
+},
+{
+  "type": "node",
+  "id": 2684749333,
+  "lat": 26.9105453,
+  "lon": 75.7896080,
+  "tags": {
+    "addr:city": "Jaipur",
+    "name": "Hari Mahal Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 2690970281,
+  "lat": 26.9026493,
+  "lon": 75.7923721,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 2694200840,
+  "lat": 26.9047068,
+  "lon": 75.7805686,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "1 Shivaji Nagar, Civil Lines, jaipur – 302006, Rajasthan, India",
+    "addr:postcode": "302006",
+    "addr:street": "1 Shivaji Nagar, Civil Lines",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ALCS: Cosmetic Surgery, Hair Transplant & Laser Clinic in Jaipur"
+  }
+},
+{
+  "type": "node",
+  "id": 2749428859,
+  "lat": 26.9298505,
+  "lon": 75.8085502,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:postcode": "302016",
+    "addr:street": "Chand Pole",
+    "name": "Bissau Palace Hotel",
+    "tourism": "hotel",
+    "wikidata": "Q20638819"
+  }
+},
+{
+  "type": "node",
+  "id": 2777043234,
+  "lat": 26.9072246,
+  "lon": 75.7771383,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ESIC Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2777043235,
+  "lat": 26.9173942,
+  "lon": 75.8046009,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Old Green Tandori Dhaba"
+  }
+},
+{
+  "type": "node",
+  "id": 2803462739,
+  "lat": 26.9159152,
+  "lon": 75.7923090,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:postcode": "302001",
+    "email": "reservation@pearlpalaceheritage.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Pearl Palace Heritage",
+    "phone": "+91-141-2375242",
+    "tourism": "hotel",
+    "website": "https://www.pearlpalaceheritage.com/",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 3209386497,
+  "lat": 26.9206156,
+  "lon": 75.8041948,
+  "tags": {
+    "amenity": "cafe",
+    "description": "Inside Hotel Arya Niwas",
+    "name": "Chitra Café"
+  }
+},
+{
+  "type": "node",
+  "id": 3209386498,
+  "lat": 26.9236483,
+  "lon": 75.7994386,
+  "tags": {
+    "addr:city": "Jaipur",
+    "name": "Golden Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3225542708,
+  "lat": 26.9165447,
+  "lon": 75.7958692,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:postcode": "302001",
+    "email": "info@chitrakatha.co.in",
+    "name": "Chitra Katha",
+    "tourism": "hotel",
+    "website": "https://chitrakatha.co.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 3408348664,
+  "lat": 26.9230065,
+  "lon": 75.8016881,
+  "tags": {
+    "addr:postcode": "302006",
+    "addr:street": "Station Road",
+    "email": "mangal35@yahoo.co.in",
+    "internet_access": "no",
+    "name": "Jai Mangal Palace",
+    "phone": "0141-2378901",
+    "phone2": "0141-2367777",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3596879905,
+  "lat": 26.9215443,
+  "lon": 75.8005503,
+  "tags": {
+    "name": "Hotel Shalimar",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3677353031,
+  "lat": 26.9169156,
+  "lon": 75.8063152,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 3685074596,
+  "lat": 26.9155550,
+  "lon": 75.7949393,
+  "tags": {
+    "amenity": "cafe",
+    "check_date": "2023-10-23",
+    "name": "Nibs",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3685075825,
+  "lat": 26.9194775,
+  "lon": 75.7996659,
+  "tags": {
+    "addr:housenumber": "109",
+    "addr:street": "M. I. Road",
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+  }
+},
+{
+  "type": "node",
+  "id": 3806485612,
+  "lat": 26.9267314,
+  "lon": 75.7944208,
+  "tags": {
+    "name": "Golden Manor",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3806491202,
+  "lat": 26.9275307,
+  "lon": 75.7953243,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "B2 EF",
+    "addr:street": "Shiv Marg, Bani Park",
+    "name": "Rukmani Garden",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3806491206,
+  "lat": 26.9270266,
+  "lon": 75.7948809,
+  "tags": {
+    "name": "Tara Niwas",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3806698412,
+  "lat": 26.9165347,
+  "lon": 75.8107186,
+  "tags": {
+    "name": "Hotel Rangoli",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3806704620,
+  "lat": 26.9161685,
+  "lon": 75.8107981,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Sanjay Medical Store",
+    "shop": "chemist"
+  }
+},
+{
+  "type": "node",
+  "id": 3806705458,
+  "lat": 26.9161162,
+  "lon": 75.8103552,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Sri Nrisinghji Mandir"
+  }
+},
+{
+  "type": "node",
+  "id": 3828828466,
+  "lat": 26.9196877,
+  "lon": 75.7912768,
+  "tags": {
+    "name": "ITC Rajputana",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3830464220,
+  "lat": 26.9313342,
+  "lon": 75.8002660,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:postcode": "302016",
+    "addr:street": "Meera Marg",
+    "amenity": "restaurant",
+    "check_date": "2026-07-28",
+    "contact:instagram": "https://www.instagram.com/doodhmisthanbhandar",
+    "diet:vegetarian": "only",
+    "name": "Doodh Misthan Bhandar",
+    "shop": "confectionery",
+    "short_name": "DMB",
+    "toilets": "yes",
+    "toilets:wheelchair": "no",
+    "website": "https://doodhmisthanbhandar.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 3840690967,
+  "lat": 26.9024219,
+  "lon": 75.7862058,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "Ram Mandir",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "node",
+  "id": 3842344276,
+  "lat": 26.9164285,
+  "lon": 75.8094487,
+  "tags": {
+    "addr:housenumber": "D-183, Mahesh Marg, D-Block, Sector 4, Malviya Nagar, Jaipur, Rajasthan 302017",
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Yo China"
+  }
+},
+{
+  "type": "node",
+  "id": 3842381186,
+  "lat": 26.9166441,
+  "lon": 75.8078220,
+  "tags": {
+    "name": "Leisure Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 3842381190,
+  "lat": 26.9166580,
+  "lon": 75.8089072,
+  "tags": {
+    "addr:housenumber": "New Colony Jaipur, Rajasthan 302007",
+    "amenity": "marketplace",
+    "name": "Jayanti Market"
+  }
+},
+{
+  "type": "node",
+  "id": 3912110531,
+  "lat": 26.9216983,
+  "lon": 75.7968445,
+  "tags": {
+    "addr:postcode": "302001",
+    "addr:street": "Station Road",
+    "amenity": "restaurant",
+    "name": "Kanyi Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 4014990003,
+  "lat": 26.9058881,
+  "lon": 75.7969727,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "R-14",
+    "addr:postcode": "302001",
+    "addr:street": "Yudhishthir Marg",
+    "contact:facebook": "hotelshikha",
+    "contact:instagram": "hotelshikha",
+    "contact:twitter": "shikhahoteljai",
+    "email": "info@hotelshikha.com",
+    "internet_access": "wlan",
+    "level": "-1",
+    "name": "Hotel Shikha",
+    "opening_hours": "24/7",
+    "operator": "Deepak Sharma",
+    "phone": "+919582221212",
+    "smoking": "outside",
+    "tourism": "hotel",
+    "website": "https://www.hotelshikha.com/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4015018939,
+  "lat": 26.9060748,
+  "lon": 75.7970467,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "R-14",
+    "addr:postcode": "302001",
+    "addr:street": "Yudhishthir Marg",
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "brand:wikipedia": "en:Café Coffee Day",
+    "cuisine": "coffee_shop",
+    "internet_access": "no",
+    "level": "0",
+    "name": "Cafe Coffee Day",
+    "opening_hours": "11:00-23:00",
+    "phone": "+911414048647",
+    "smoking": "outside",
+    "takeaway": "yes",
+    "website": "https://www.cafecoffeeday.com/",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4043290405,
+  "lat": 26.9244262,
+  "lon": 75.7900785,
+  "tags": {
+    "name": "Royal Aashiyana",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4348672497,
+  "lat": 26.9198945,
+  "lon": 75.7987261,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mohan Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 4350999402,
+  "lat": 26.9113177,
+  "lon": 75.8021874,
+  "tags": {
+    "name": "Shakun Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4408430990,
+  "lat": 26.9227841,
+  "lon": 75.7994632,
+  "tags": {
+    "internet_access": "wlan",
+    "name": "Hotel arco palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4481447368,
+  "lat": 26.9306298,
+  "lon": 75.8045620,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Sikar House , Jaipur"
+  }
+},
+{
+  "type": "node",
+  "id": 4486240690,
+  "lat": 26.9206139,
+  "lon": 75.8046914,
+  "tags": {
+    "name": "crown palace",
+    "name:en": "Crown Palace",
+    "status": "closed",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4486241989,
+  "lat": 26.9203714,
+  "lon": 75.8049756,
+  "tags": {
+    "name": "hotel vijeet palace",
+    "name:en": "Hotel Vijeet Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4486242089,
+  "lat": 26.9209213,
+  "lon": 75.8039303,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "italian_pizza",
+    "name": "bella italia",
+    "name:en": "Bella Italia"
+  }
+},
+{
+  "type": "node",
+  "id": 4550469478,
+  "lat": 26.9337400,
+  "lon": 75.7898598,
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Sindhi Colony Market"
+  }
+},
+{
+  "type": "node",
+  "id": 4579745989,
+  "lat": 26.9163329,
+  "lon": 75.7956078,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese;indian;italian",
+    "internet_access": "wlan",
+    "name": "Peacock rooftop restaurant",
+    "opening_hours": "Mo-Su 07:30-23:30"
+  }
+},
+{
+  "type": "node",
+  "id": 4621858291,
+  "lat": 26.9185644,
+  "lon": 75.8077715,
+  "tags": {
+    "addr:postcode": "302001",
+    "addr:street": "9, Gopinath Marg, New Colony, Near Panch Batti",
+    "amenity": "hospital",
+    "email": "hospital@jaipurdentalhospital.com",
+    "healthcare": "hospital",
+    "internet_access": "wlan",
+    "name": "jaipur dental hospital",
+    "name:en": "Jaipur Dental Hospital",
+    "opening_hours": "Mo-Su 10:00-20:00",
+    "phone": "+91-141-2368183",
+    "website": "https://jaipurdentalhospital.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 4744578221,
+  "lat": 26.9164507,
+  "lon": 75.7991333,
+  "tags": {
+    "amenity": "cafe",
+    "name": "coffey Day"
+  }
+},
+{
+  "type": "node",
+  "id": 4744959021,
+  "lat": 26.9223503,
+  "lon": 75.8003082,
+  "tags": {
+    "name": "Paul Avenue",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4787877205,
+  "lat": 26.9015111,
+  "lon": 75.7849894,
+  "tags": {
+    "addr:street": "Hawa sadak",
+    "name": "Ginger Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 4826369122,
+  "lat": 26.9120381,
+  "lon": 75.7920659,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Cheap food places",
+    "name:hi": "Cheap food places"
+  }
+},
+{
+  "type": "node",
+  "id": 4830934021,
+  "lat": 26.9063152,
+  "lon": 75.7966924,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Dhaba",
+    "name:hi": "Dhaba"
+  }
+},
+{
+  "type": "node",
+  "id": 4900113521,
+  "lat": 26.9170712,
+  "lon": 75.8047235,
+  "tags": {
+    "amenity": "restaurant",
+    "diet:vegetarian": "only",
+    "name": "Green Restaurant Pure Vegetarian"
+  }
+},
+{
+  "type": "node",
+  "id": 4959496421,
+  "lat": 26.9169731,
+  "lon": 75.8040700,
+  "tags": {
+    "addr:street": "Mirza Ismail Road",
+    "amenity": "restaurant",
+    "cuisine": "indian;asian",
+    "diet:vegetarian": "yes",
+    "name": "Copper Chimney",
+    "name:en": "Copper Chimney",
+    "opening_hours": "Mo-Su 18:30-23:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5213122428,
+  "lat": 26.9069676,
+  "lon": 75.7893810,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "34-A",
+    "addr:postcode": "302006",
+    "addr:street": "Shree Rampura Colony",
+    "amenity": "restaurant",
+    "name": "Lazy Mozo Backpackers"
+  }
+},
+{
+  "type": "node",
+  "id": 5249183922,
+  "lat": 26.9194326,
+  "lon": 75.7997638,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:street": "Mirza Ismail Road",
+    "amenity": "cafe",
+    "cuisine": "bun_samosa;tea",
+    "name": "Gulab Ji Chai",
+    "opening_hours": "Mo-Su 06:00-20:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5287241780,
+  "lat": 26.9027740,
+  "lon": 75.7927199,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "22",
+    "addr:postcode": "302001",
+    "addr:street": "Godam Circle",
+    "addr:unit": "Plot No. 1",
+    "brand": "Holiday Inn",
+    "brand:wikidata": "Q2717882",
+    "name": "Holiday Inn Jaipur City Centre",
+    "name:hi": "हॉलिडे इन जयपुर सिटी सेंटर",
+    "operator": "Holiday Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5340747922,
+  "lat": 26.9244566,
+  "lon": 75.7877300,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Shama Bhojnyala"
+  }
+},
+{
+  "type": "node",
+  "id": 5342932521,
+  "lat": 26.9241359,
+  "lon": 75.7897529,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Maggie rooftop restaurant , Jaipur"
+  }
+},
+{
+  "type": "node",
+  "id": 5422169221,
+  "lat": 26.9042168,
+  "lon": 75.7969605,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Curious Life Coffee Roasters"
+  }
+},
+{
+  "type": "node",
+  "id": 5435212024,
+  "lat": 26.9180476,
+  "lon": 75.8093779,
+  "tags": {
+    "name": "hotel aroma classic",
+    "name:en": "Hotel Aroma Classic",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5435486822,
+  "lat": 26.9186400,
+  "lon": 75.8103618,
+  "tags": {
+    "name": "hotel welcome",
+    "name:en": "Hotel Welcome",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 5436562222,
+  "lat": 26.9331132,
+  "lon": 75.7963001,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "name:en": "HP",
+    "official_name": "Hindustan Petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 5473212045,
+  "lat": 26.9177909,
+  "lon": 75.7950769,
+  "tags": {
+    "amenity": "police",
+    "name": "Police Station"
+  }
+},
+{
+  "type": "node",
+  "id": 5717785320,
+  "lat": 26.9284344,
+  "lon": 75.7923832,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Umaid Bhawan"
+  }
+},
+{
+  "type": "node",
+  "id": 5756676422,
+  "lat": 26.9317960,
+  "lon": 75.7918159,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sanjavani hospital",
+    "name:en": "Sanjavani hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5953407587,
+  "lat": 26.9140104,
+  "lon": 75.7987636,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Jaipur modern"
+  }
+},
+{
+  "type": "node",
+  "id": 6081535814,
+  "lat": 26.9162485,
+  "lon": 75.8098572,
+  "tags": {
+    "access": "yes",
+    "historic": "monument",
+    "image": "http://online.mnit.ac.in/About_Jaipur/images/panchbatti/panch1.jpg",
+    "name": "Paanch Batti"
+  }
+},
+{
+  "type": "node",
+  "id": 6249028885,
+  "lat": 26.9162022,
+  "lon": 75.7958659,
+  "tags": {
+    "addr:housenumber": "59 hathroi fort",
+    "addr:postcode": "302001",
+    "addr:street": "Hari Kisham Somani Marg",
+    "amenity": "restaurant",
+    "cuisine": "italian_pizza;crepe;noodles;asian;pancake;italian;sandwich;curry;ice_cream;local;mediterranean;chinese;tea;fine_dining;pizza;pasta;indian",
+    "email": "hotelkalyan@gmail.com",
+    "internet_access": "wlan",
+    "name": "Kalyan Rooftop Restaurant",
+    "opening_hours": "Mo-Su 07:00-23:50",
+    "operator": "Manoj Gupta",
+    "phone": "9314501591",
+    "website": "https://www.hotelkalyan.com/dining"
+  }
+},
+{
+  "type": "node",
+  "id": 6339283185,
+  "lat": 26.9161385,
+  "lon": 75.7959052,
+  "tags": {
+    "addr:housenumber": "59 hathroi fort",
+    "addr:postcode": "302001",
+    "addr:street": "Hari Kisham Somani Marg",
+    "email": "hotelkalyan@yahoo.co.in",
+    "internet_access": "wlan",
+    "name": "Hotel Kalyan",
+    "opening_hours": "24/7",
+    "operator": "Manoj Gupta",
+    "phone": "9314501591",
+    "tourism": "hotel",
+    "website": "https://www.hotelkalyan.com"
+  }
+},
+{
+  "type": "node",
+  "id": 6477759985,
+  "lat": 26.9163003,
+  "lon": 75.8080015,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "dasaprakash",
+    "name:en": "dasaprakash"
+  }
+},
+{
+  "type": "node",
+  "id": 6479937688,
+  "lat": 26.9242783,
+  "lon": 75.7883111,
+  "tags": {
+    "amenity": "restaurant",
+    "description": "Indian restaurant (meal 60-120R, chapati 6R, thali 80-140R)",
+    "name": "Shri Krishna Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 6509321886,
+  "lat": 26.9253797,
+  "lon": 75.7909073,
+  "tags": {
+    "addr:postcode": "302016",
+    "addr:street": "Kabir Marg",
+    "amenity": "restaurant",
+    "cuisine": "italian_pizza;pasta;asian;italian;indian",
+    "email": "atithiyacafe@gmail.com",
+    "name": "Atithiya",
+    "phone": "8290405434"
+  }
+},
+{
+  "type": "node",
+  "id": 6630557586,
+  "lat": 26.9231668,
+  "lon": 75.7937215,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "check_date": "2026-09-07",
+    "name": "Bharat Petroleum",
+    "name:en": "Bharat Petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 6766661285,
+  "lat": 26.9024904,
+  "lon": 75.7943953,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Nibs Restaurant Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 6781629585,
+  "lat": 26.9373684,
+  "lon": 75.7962704,
+  "tags": {
+    "name": "Hotel Sarang Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 6908274785,
+  "lat": 26.9053917,
+  "lon": 75.7943144,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Brown Bites bakes and cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 6968230696,
+  "lat": 26.9019038,
+  "lon": 75.7763672,
+  "tags": {
+    "amenity": "police",
+    "name": "Sodala Thana",
+    "name:en": "Sodala Police Station"
+  }
+},
+{
+  "type": "node",
+  "id": 7025015210,
+  "lat": 26.9245242,
+  "lon": 75.7880560,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "D-9, Kabir Marg, Bani Park",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Bani Park Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7025222996,
+  "lat": 26.9081588,
+  "lon": 75.7963179,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "21,Near Bagadia Bhawan, Jamna Lal Bajaj Marg, C-Scheme, Jaipur",
+    "addr:postcode": "302005",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "name": "Anand Eye Hospital",
+    "source": "OpenGovernmentData",
+    "website": "https://anandeyehospital.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7027516600,
+  "lat": 26.9012510,
+  "lon": 75.7969281,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "4/A, Tilak Marg",
+    "addr:postcode": "302003",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "urology",
+    "name": "Dr Roy Chowdary's Institute Of Urology",
+    "source": "OpenGovernmentData",
+    "website": "https://instituteofurology.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 7030524543,
+  "lat": 26.9388918,
+  "lon": 75.7810803,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "43, Ashok Vihar, Ambabari Bridge, Behind Petrol Pump, Jhotwara",
+    "addr:postcode": "302012",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "C.B.L. Memorial Holy Family Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7030599187,
+  "lat": 26.9378000,
+  "lon": 75.7929099,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Shastri Nagar",
+    "addr:postcode": "302013",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Dental College and Hospital, Jaipur",
+    "operator:type": "government",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7030617003,
+  "lat": 26.9354644,
+  "lon": 75.7881075,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Bani Park, Jaipur",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Jaipur Fertility Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7030621054,
+  "lat": 26.9263698,
+  "lon": 75.8066270,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Chand-Pole Gate,Near Police Lines",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Zanana Hospital",
+    "source": "OpenGovernmentData",
+    "website": "health.rajasthan.gov.in"
+  }
+},
+{
+  "type": "node",
+  "id": 7030796055,
+  "lat": 26.8981570,
+  "lon": 75.7805492,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "#18, Nandpuri Extension, Behind Chambal Grid,Hawa Sadak",
+    "addr:postcode": "302019",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sita Devi Hospital",
+    "source": "OpenGovernmentData",
+    "website": "https://sitadevihospitals.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7034765952,
+  "lat": 26.9136622,
+  "lon": 75.8025286,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "K-20, Malan Ka Chauraha, Malviya Marg, C Scheme",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "K.C. Memorial Eye Hospital",
+    "source": "OpenGovernmentData",
+    "website": "https://www.kcmemorial.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 7035107000,
+  "lat": 26.9096883,
+  "lon": 75.7899821,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "1, Jacob Road, Civil Lines",
+    "addr:postcode": "302006",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Gautam Hospital and Research Center",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7036765142,
+  "lat": 26.9379927,
+  "lon": 75.8008106,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "A-1, Pani Ki Tanki Circle,Shastri Nagar",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "name": "Goyal Hospital, Jaipur",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7037601487,
+  "lat": 26.9292350,
+  "lon": 75.7834410,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Military hospital Jaipur"
+  }
+},
+{
+  "type": "node",
+  "id": 7037995243,
+  "lat": 26.9372945,
+  "lon": 75.7896405,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Plot No. 145, Indra Colony, Jhotwara Road",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "orthopaedics",
+    "name": "Diwakar Orthopedic and General Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7038265808,
+  "lat": 26.9080954,
+  "lon": 75.7908113,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "A-2, Jamnnalal Bazaz Marg, C-Scheme",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "ophthalmology",
+    "name": "Dr Agarwals Eye Hospital",
+    "operator": "Dr. Agarwal's Eye Hospital",
+    "operator:wikidata": "Q17052044",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7038417547,
+  "lat": 26.9098833,
+  "lon": 75.8023066,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "J-62 Krishna Marg, C-Scheme",
+    "addr:postcode": "302005",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "name": "Nirmala Hospital and Research Center",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7039515196,
+  "lat": 26.9243777,
+  "lon": 75.7892007,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Ke-3, Kabir Marg , Bani Park",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Shah Hospital, Jaipur",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7039556018,
+  "lat": 26.9128574,
+  "lon": 75.7970139,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "R 8/A, Yudhishtar Marg Behind Ashok Nagar Police Station",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Sr Kalla Memorial Gastro and General Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7039567318,
+  "lat": 26.9139408,
+  "lon": 75.7984489,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "50,Dhuleshwar Bagh, C-Scheme",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dhuleshwar Hospital and Laser Skin Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7039702397,
+  "lat": 26.9144575,
+  "lon": 75.7962348,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "62-A,Dhuleshwar Garden,C-Scheme",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Vivekanand Hospital and Fertility Centre",
+    "source": "OpenGovernmentData",
+    "website": "https://www.vivekanandfertility.com"
+  }
+},
+{
+  "type": "node",
+  "id": 7040101983,
+  "lat": 26.8990259,
+  "lon": 75.7793590,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "#23, Brij Colony,Behind Rseb Office, ,Hawa Sadak, Civil Lines",
+    "addr:postcode": "302006",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Pooja Hospital and Medical Research Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040112739,
+  "lat": 26.9298780,
+  "lon": 75.8011875,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Kartavya, B-13 Shiv Marg,Bani Park Jaipur",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Meera Hospital, Jaipur",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040117143,
+  "lat": 26.9359662,
+  "lon": 75.7957385,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "103, Shastri Nagar Road Near Pital Factory",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Maharshi Child Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040142166,
+  "lat": 26.9288610,
+  "lon": 75.7972808,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "B-5,Shiv Marg,Bani Park",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Satellite Hospital, Jaipur",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040206604,
+  "lat": 26.9024888,
+  "lon": 75.7763958,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "1, Hawa Sarak, Civil Lines",
+    "addr:postcode": "302006",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Swaroop Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040387295,
+  "lat": 26.9318006,
+  "lon": 75.7930020,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "D-78 Ghiya Marg, Bani Park",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr Sardar Singh Memorial Hospital(Managed By M/S Kamal Clinic and Nursing Home)",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040401357,
+  "lat": 26.9390102,
+  "lon": 75.7809287,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Near Ambawari Bridge Jhotwara Road",
+    "addr:postcode": "302012",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr.Chauhan Orthopadic centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040432235,
+  "lat": 26.9344657,
+  "lon": 75.7975852,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "37, Shopping Centre Shastri Nagar Road Near Peetal Factory",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr Atuls Child Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7040985055,
+  "lat": 26.9342445,
+  "lon": 75.7985401,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "A-7, Mukherjee Colony Shastri Nagar",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dugra Devi Memorial Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7042863528,
+  "lat": 26.9322525,
+  "lon": 75.7918172,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "F-58, Kalidas Marg, Bani Park",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr. Panicker's Sanjeevani Hospital Pvt. Ltd.",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7042869534,
+  "lat": 26.9372802,
+  "lon": 75.7957010,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Subhash Nagar Jhotwara",
+    "addr:postcode": "303103",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "T.B. Cenetorium",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7042872255,
+  "lat": 26.9354300,
+  "lon": 75.7980855,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Shastri Nagar Jaipur",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Dr.M.R.Grewal Memorial Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7043371087,
+  "lat": 26.9377151,
+  "lon": 75.7854078,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "name": "MK Filling Station - Bharat petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 7043371092,
+  "lat": 26.9393253,
+  "lon": 75.7809441,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+  }
+},
+{
+  "type": "node",
+  "id": 7043371159,
+  "lat": 26.9154928,
+  "lon": 75.7889389,
+  "tags": {
+    "leisure": "garden",
+    "name": "Ganpati Nagar Ground"
+  }
+},
+{
+  "type": "node",
+  "id": 7043371160,
+  "lat": 26.9162526,
+  "lon": 75.7866588,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Railway Hospital",
+    "name:hi": "रेलवे हॉस्पिटल"
+  }
+},
+{
+  "type": "node",
+  "id": 7046290870,
+  "lat": 26.8994490,
+  "lon": 75.7929487,
+  "tags": {
+    "addr:city": "jaipur",
+    "addr:street": "Sahakar Marg",
+    "amenity": "restaurant",
+    "name": "Virasat Heritage Restaurant",
+    "name:hi": "विरासत रेस्टोरेंट"
+  }
+},
+{
+  "type": "node",
+  "id": 7190468085,
+  "lat": 26.9113009,
+  "lon": 75.8017201,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Molly Moo"
+  }
+},
+{
+  "type": "node",
+  "id": 7232291585,
+  "lat": 26.9132795,
+  "lon": 75.7940823,
+  "tags": {
+    "addr:housenumber": "18",
+    "addr:street": "Ajmer pulia",
+    "amenity": "cafe",
+    "cuisine": "breakfast;indian",
+    "diet:vegetarian": "yes",
+    "name": "Charis cafe",
+    "name:ru": "Чарис кафе",
+    "opening_hours": "Mo-Su 09:00-21:00",
+    "phone": "+9190251 55906",
+    "website": "https://charis-cafe-cafe.business.site"
+  }
+},
+{
+  "type": "node",
+  "id": 7279062535,
+  "lat": 26.9379473,
+  "lon": 75.7948581,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Near Shastri Nagar, Jaipur",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "TB Hospital",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7279062612,
+  "lat": 26.9286780,
+  "lon": 75.7972582,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Todarmal Marg, Near Shiv Circle, Bani Park, Jaipur",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "addr:subdistrict": "Jaipur",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Satellite Hospital, Banipark  , Jaipur",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7279102584,
+  "lat": 26.9078930,
+  "lon": 75.7833740,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Raj Bhavan, Civil Lines, Madrampur, Raj Bhavan Road",
+    "addr:postcode": "302006",
+    "addr:state": "Rajasthan",
+    "addr:subdistrict": "Jaipur",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Government Homeopathic Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "node",
+  "id": 7329285523,
+  "lat": 26.9217554,
+  "lon": 75.7946107,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "Main D-Villa Building, Khasa Kothi Circle",
+    "addr:postcode": "302001",
+    "addr:street": "Mirza Ismail Road",
+    "contact:email": "reservations@nirbanapalace.com",
+    "name": "Nibana Palace - A Heritage Hotel",
+    "tourism": "hotel",
+    "website": "https://nirbanapalace.com"
+  }
+},
+{
+  "type": "node",
+  "id": 7698409990,
+  "lat": 26.9092879,
+  "lon": 75.7706864,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Krishna Puri, Jamuna Nagar, Sodala",
+    "addr:postcode": "302006",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Ayurvedic Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698486532,
+  "lat": 26.9360211,
+  "lon": 75.7884758,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Sindhi Colony",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Lekhra Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698486537,
+  "lat": 26.9170977,
+  "lon": 75.7952368,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Sanjay Marg, Ajmer Road",
+    "addr:postcode": "302006",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Triveni Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698486549,
+  "lat": 26.9343462,
+  "lon": 75.7904621,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Janta Colony, Sindhi Colony, Bani Park",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Raisinghani Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698486583,
+  "lat": 26.9366080,
+  "lon": 75.7899240,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Bani Park, Jaipur",
+    "addr:postcode": "302016",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Soni Nursing Home",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698578014,
+  "lat": 26.9149660,
+  "lon": 75.8095440,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Vaishali Nagar",
+    "addr:housenumber": "plot no c, JTN Anukampa Plaza, Ground Floor & First Floor, 20-A, Bhagwan Das Rd, Jaipur, Rajasthan 302001",
+    "addr:postcode": "302007",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ASG Eye Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698578022,
+  "lat": 26.9251063,
+  "lon": 75.8112535,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Chandpole",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Pink City Fracture & General Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698578032,
+  "lat": 26.9254445,
+  "lon": 75.8102949,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Chandpole Bazar, Chandpole, Pink City",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "New life Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 7698578056,
+  "lat": 26.9229133,
+  "lon": 75.8089218,
+  "tags": {
+    "addr:district": "Jaipur",
+    "addr:full": "Chandpole Bazar, Chandpole",
+    "addr:housenumber": "WRF5+4HH, Topkhane Ka Rasta, Chandpole Bazar, Chandpole, Pink City, Jaipur, Rajasthan 302001",
+    "addr:postcode": "302001",
+    "addr:state": "Rajasthan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Mahesh Hospital",
+    "source": "Local Knowledge"
+  }
+},
+{
+  "type": "node",
+  "id": 8083911703,
+  "lat": 26.9023845,
+  "lon": 75.7866415,
+  "tags": {
+    "addr:street": "Hawa sadak",
+    "amenity": "pharmacy",
+    "dispensing": "yes",
+    "healthcare": "pharmacy",
+    "name": "KK Medicos"
+  }
+},
+{
+  "type": "node",
+  "id": 8084157086,
+  "lat": 26.9016256,
+  "lon": 75.7849972,
+  "tags": {
+    "addr:street": "Hawa sadak",
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "brand:wikipedia": "en:Café Coffee Day",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8119003881,
+  "lat": 26.9207967,
+  "lon": 75.7960023,
+  "tags": {
+    "addr:housenumber": "12 park street",
+    "check_date": "2026-09-08",
+    "name": "Hotel Lavanya Heritage Jaipur",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 8167940763,
+  "lat": 26.9115355,
+  "lon": 75.7850152,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "brand:wikipedia": "en:Bharat Petroleum",
+    "name": "Bharat Petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 9249525420,
+  "lat": 26.9108631,
+  "lon": 75.7952607,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "A-5, Suryavanshi Pearl",
+    "addr:postcode": "302007",
+    "addr:street": "Chomu House Circle",
+    "amenity": "cafe",
+    "brand": "Starbucks",
+    "brand:pa": "ਸਟਾਰਬਕਸ",
+    "brand:ur": "اسٹاربکس",
+    "brand:wikidata": "Q37158",
+    "brand:wikipedia": "en:Starbucks",
+    "cuisine": "coffee_shop;coffee",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Starbucks",
+    "name:pa": "ਸਟਾਰਬਕਸ",
+    "name:ur": "اسٹاربکس",
+    "official_name": "Starbucks Coffee",
+    "official_name:pa": "ਸਟਾਰਬਕਸ ਕੌਫੀ",
+    "official_name:ur": "اسٹاربکس کافی",
+    "opening_hours": "Mo-Su 09:00-22:00",
+    "website": "https://www.starbucks.in/"
+  }
+},
+{
+  "type": "node",
+  "id": 9495760718,
+  "lat": 26.8997890,
+  "lon": 75.7929507,
+  "tags": {
+    "addr:housenumber": "A/1, 21",
+    "addr:street": "Sahkar Marg, Near 22 Godown Circle, C Scheme, Jaipur, Rajasthan 302006",
+    "amenity": "cafe",
+    "description": "Breakfast, Continental & Asian fare served in a family-friendly space with outdoor seating.",
+    "name": "Café BAE",
+    "opening_hours": "Mo-Su 09:00-22:30",
+    "website": "hotellasvegasjaipur.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9867154017,
+  "lat": 26.9150126,
+  "lon": 75.8019066,
+  "tags": {
+    "name": "Amrapali Museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 10013473818,
+  "lat": 26.9109569,
+  "lon": 75.8056670,
+  "tags": {
+    "addr:housenumber": "1st floor plot no, C 46, Sarojini Marg, Panch Batti, C Scheme, Ashok Nagar, Jaipur, Rajasthan 302001",
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "thali and more",
+    "name:en": "Thali & more"
+  }
+},
+{
+  "type": "node",
+  "id": 10219412192,
+  "lat": 26.9079790,
+  "lon": 75.7793544,
+  "tags": {
+    "description": "Guest house / Hotel",
+    "name": "Pachamama HOTEL",
+    "phone": "096800 00227",
+    "tourism": "hotel",
+    "website": "https://www.facebook.com/pachamamajaipur"
+  }
+},
+{
+  "type": "node",
+  "id": 10259447809,
+  "lat": 26.9280901,
+  "lon": 75.7970653,
+  "tags": {
+    "addr:housenumber": "B19",
+    "addr:street": "Shiv Marg",
+    "amenity": "restaurant",
+    "name": "Vinay Restaurant",
+    "name:en": "Jas kitchen",
+    "opening_hours": "We-Mo 12:30-23:30"
+  }
+},
+{
+  "type": "node",
+  "id": 10745129341,
+  "lat": 26.9274262,
+  "lon": 75.7908643,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Rajastani Thali Dal Baati Churma",
+    "opening_hours": "11:00-23:00",
+    "phone": "085295 58481"
+  }
+},
+{
+  "type": "node",
+  "id": 10904661341,
+  "lat": 26.9157900,
+  "lon": 75.8101200,
+  "tags": {
+    "addr:housenumber": "WR86+73P Khandaka Mansion, Mirza Ismail Rd, near Rajmandir Cinema, Panch Batti, C Scheme, Ashok Nagar, Jaipur, Rajasthan 302001",
+    "amenity": "restaurant",
+    "name": "the doors restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 10904661667,
+  "lat": 26.9160713,
+  "lon": 75.8015668,
+  "tags": {
+    "addr:housenumber": "9th Floor, International Business Centre, Malviya Marg, C Scheme, Jaipur, Rajasthan 302001",
+    "amenity": "cafe",
+    "name": "matti indian cafe house"
+  }
+},
+{
+  "type": "node",
+  "id": 10904671039,
+  "lat": 26.9150439,
+  "lon": 75.8019015,
+  "tags": {
+    "addr:housenumber": "Ground Floor, K, 14/B, Ashok Marg, Panch Batti, C Scheme, Ashok Nagar, Jaipur, Rajasthan 302001",
+    "name": "amrapali museum",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 10904714959,
+  "lat": 26.9134489,
+  "lon": 75.8110688,
+  "tags": {
+    "leisure": "park",
+    "name": "Farm land"
+  }
+},
+{
+  "type": "node",
+  "id": 10910514684,
+  "lat": 26.9030357,
+  "lon": 75.7933662,
+  "tags": {
+    "name": "Sunday Hotel",
+    "tourism": "hotel",
+    "website": "https://www.booksundays.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 10936787897,
+  "lat": 26.9167126,
+  "lon": 75.8048644,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 11162418128,
+  "lat": 26.9073957,
+  "lon": 75.7954528,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:district": "Jaipur",
+    "addr:housenumber": "F-31",
+    "addr:postcode": "302001",
+    "addr:street": "Azad Marg",
+    "air_conditioning": "yes",
+    "amenity": "cafe",
+    "cuisine": "coffee_shop;sandwich;american;cake",
+    "description": "Freshly roasted Indian Specialty Coffee Shop and Roastery. Experience Farm to Cup.",
+    "email": "info@halflightcoffee.com",
+    "highchair": "yes",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Half Light Coffee Roasters",
+    "opening_hours": "08:00-22:00",
+    "outdoor_seating": "yes",
+    "phone": "+919602602849",
+    "takeaway": "yes",
+    "website": "https://halflightcoffee.com/",
+    "website:menu": "https://fudr.in/welcome/1162000"
+  }
+},
+{
+  "type": "node",
+  "id": 11590666267,
+  "lat": 26.9361625,
+  "lon": 75.7921790,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+  }
+},
+{
+  "type": "node",
+  "id": 11590790757,
+  "lat": 26.9341212,
+  "lon": 75.7954262,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+  }
+},
+{
+  "type": "node",
+  "id": 11722379870,
+  "lat": 26.9265233,
+  "lon": 75.8095157,
+  "tags": {
+    "amenity": "place_of_worship",
+    "level": "0",
+    "name": "Shri Chandpol Hanuman Mandir",
+    "religion": "hindu",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11725249801,
+  "lat": 26.9196741,
+  "lon": 75.7886132,
+  "tags": {
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "level": "0",
+    "name": "Dawa Dost",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11725249803,
+  "lat": 26.9205900,
+  "lon": 75.7888677,
+  "tags": {
+    "amenity": "restaurant",
+    "diet:vegetarian": "only",
+    "level": "0",
+    "name": "Roop Basant Pavitra Bhojanalaya",
+    "opening_hours": "24/7",
+    "takeaway": "yes",
+    "toilets:access": "customers",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11725249804,
+  "lat": 26.9205952,
+  "lon": 75.7888436,
+  "tags": {
+    "amenity": "restaurant",
+    "diet:vegetarian": "only",
+    "level": "0",
+    "name": "Khandelwal",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11747608169,
+  "lat": 26.9027944,
+  "lon": 75.7931002,
+  "tags": {
+    "brand": "Holiday Inn",
+    "brand:wikidata": "Q2717882",
+    "name": "Holiday Inn",
+    "name:en": "HOLIDAY INN",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 11760727012,
+  "lat": 26.9021987,
+  "lon": 75.7726597,
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:street": "Ajmer Road",
+    "amenity": "cafe",
+    "cuisine": "indian",
+    "name": "Laxmi"
+  }
+},
+{
+  "type": "node",
+  "id": 11764154269,
+  "lat": 26.9148703,
+  "lon": 75.8047591,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Annpoornam"
+  }
+},
+{
+  "type": "node",
+  "id": 11764244645,
+  "lat": 26.9046016,
+  "lon": 75.7760470,
+  "tags": {
+    "addr:city": "Jaipur",
+    "amenity": "place_of_worship",
+    "denomination": "hindu",
+    "name": "Shree Mahadev Mandir",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "node",
+  "id": 11765686547,
+  "lat": 26.9017025,
+  "lon": 75.7825909,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+  }
+},
+{
+  "type": "node",
+  "id": 11765964116,
+  "lat": 26.8988076,
+  "lon": 75.7935498,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+  }
+},
+{
+  "type": "node",
+  "id": 11952033278,
+  "lat": 26.9257317,
+  "lon": 75.7907326,
+  "tags": {
+    "addr:city": "Jaipur, Rajasthan",
+    "addr:housenumber": "AD-1B",
+    "addr:postcode": "302016",
+    "addr:street": "Devi Marg, New, Collectorate Cir",
+    "name": "Dev Mahal",
+    "tourism": "hotel",
+    "website": "https://www.devmahal.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12358211503,
+  "lat": 26.9247973,
+  "lon": 75.7899824,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Shree Sanwariya Sarkar"
+  }
+},
+{
+  "type": "node",
+  "id": 12358211504,
+  "lat": 26.9248809,
+  "lon": 75.7901504,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "medkart"
+  }
+},
+{
+  "type": "node",
+  "id": 12358211703,
+  "lat": 26.9246930,
+  "lon": 75.7906604,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Shri Shyam Pavitra Bhojnalaya"
+  }
+},
+{
+  "type": "node",
+  "id": 12358212002,
+  "lat": 26.9244798,
+  "lon": 75.7905539,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Anjani"
+  }
+},
+{
+  "type": "node",
+  "id": 12361057202,
+  "lat": 26.9295695,
+  "lon": 75.7967760,
+  "tags": {
+    "amenity": "pharmacy",
+    "name": "Somani Mediserve"
+  }
+},
+{
+  "type": "node",
+  "id": 12361795401,
+  "lat": 26.9344284,
+  "lon": 75.7948812,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Maxwell"
+  }
+},
+{
+  "type": "node",
+  "id": 12361795413,
+  "lat": 26.9236666,
+  "lon": 75.7903460,
+  "tags": {
+    "name": "Shreesha",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12361795417,
+  "lat": 26.9256027,
+  "lon": 75.7910741,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Fresh Bites"
+  }
+},
+{
+  "type": "node",
+  "id": 12361795506,
+  "lat": 26.9179347,
+  "lon": 75.7903436,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Krishna Bhojnalya"
+  }
+},
+{
+  "type": "node",
+  "id": 12361795508,
+  "lat": 26.9261867,
+  "lon": 75.7901402,
+  "tags": {
+    "name": "Miraya",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12361796202,
+  "lat": 26.9177934,
+  "lon": 75.7904291,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Atithi"
+  }
+},
+{
+  "type": "node",
+  "id": 12361796205,
+  "lat": 26.9236764,
+  "lon": 75.7904635,
+  "tags": {
+    "name": "Satkar",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12361796212,
+  "lat": 26.9285108,
+  "lon": 75.7933658,
+  "tags": {
+    "name": "Empire Regency",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12361796306,
+  "lat": 26.9286951,
+  "lon": 75.7891802,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Kebabs and Curries Company"
+  }
+},
+{
+  "type": "node",
+  "id": 12365225001,
+  "lat": 26.9332474,
+  "lon": 75.8045387,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "fried chicken"
+  }
+},
+{
+  "type": "node",
+  "id": 12367918016,
+  "lat": 26.9242284,
+  "lon": 75.8038092,
+  "tags": {
+    "name": "Metro View",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12367921602,
+  "lat": 26.9228362,
+  "lon": 75.7999201,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Rajasthan Craft Plaza Family Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 12369816602,
+  "lat": 26.9235408,
+  "lon": 75.7884766,
+  "tags": {
+    "name": "Bharat",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369816604,
+  "lat": 26.9228991,
+  "lon": 75.7881135,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "J. K"
+  }
+},
+{
+  "type": "node",
+  "id": 12369816606,
+  "lat": 26.9212518,
+  "lon": 75.7877911,
+  "tags": {
+    "amenity": "hotel",
+    "check_date": "2025-11-02",
+    "diet:vegetarian": "yes",
+    "name": "Raya Inn",
+    "name:en": "Raya Inn"
+  }
+},
+{
+  "type": "node",
+  "id": 12369816609,
+  "lat": 26.9222701,
+  "lon": 75.7910356,
+  "tags": {
+    "name": "Classic Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369816610,
+  "lat": 26.9222658,
+  "lon": 75.7909272,
+  "tags": {
+    "name": "Fly",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369816612,
+  "lat": 26.9226488,
+  "lon": 75.7910369,
+  "tags": {
+    "name": "Unique Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369816614,
+  "lat": 26.9242731,
+  "lon": 75.7906031,
+  "tags": {
+    "name": "Ritu",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369822802,
+  "lat": 26.9230140,
+  "lon": 75.7882864,
+  "tags": {
+    "name": "Jaipur",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369822807,
+  "lat": 26.9224532,
+  "lon": 75.7909324,
+  "tags": {
+    "name": "Ld Prime",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369822901,
+  "lat": 26.9229400,
+  "lon": 75.7882385,
+  "tags": {
+    "name": "Morgan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369822903,
+  "lat": 26.9243044,
+  "lon": 75.7907048,
+  "tags": {
+    "name": "Galaxy Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12369823001,
+  "lat": 26.9223538,
+  "lon": 75.7878260,
+  "tags": {
+    "name": "Scharma Inn",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12373714204,
+  "lat": 26.9228662,
+  "lon": 75.8013105,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Rajasthani Thali"
+  }
+},
+{
+  "type": "node",
+  "id": 12373714205,
+  "lat": 26.9225559,
+  "lon": 75.7991003,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Thali House"
+  }
+},
+{
+  "type": "node",
+  "id": 12376556604,
+  "lat": 26.9216842,
+  "lon": 75.8004930,
+  "tags": {
+    "name": "Gaurav",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376556606,
+  "lat": 26.9213955,
+  "lon": 75.8007542,
+  "tags": {
+    "name": "Royal Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376556611,
+  "lat": 26.9222401,
+  "lon": 75.7970969,
+  "tags": {
+    "name": "Milan Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376556612,
+  "lat": 26.9228666,
+  "lon": 75.7971838,
+  "tags": {
+    "name": "Mahendra",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376556901,
+  "lat": 26.9228615,
+  "lon": 75.7973295,
+  "tags": {
+    "name": "Roopraj",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376557202,
+  "lat": 26.9259769,
+  "lon": 75.7975955,
+  "tags": {
+    "name": "Anuja",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376557302,
+  "lat": 26.9217570,
+  "lon": 75.8004274,
+  "tags": {
+    "name": "Kumar",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376557307,
+  "lat": 26.9241475,
+  "lon": 75.7973765,
+  "tags": {
+    "name": "Avantika Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376557502,
+  "lat": 26.9225465,
+  "lon": 75.7991785,
+  "tags": {
+    "name": "Ramji",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376557504,
+  "lat": 26.9214714,
+  "lon": 75.8008636,
+  "tags": {
+    "name": "Pink Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376557505,
+  "lat": 26.9218853,
+  "lon": 75.7973434,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Bikaner Bhojnalaya"
+  }
+},
+{
+  "type": "node",
+  "id": 12376557506,
+  "lat": 26.9217566,
+  "lon": 75.7966252,
+  "tags": {
+    "name": "Kanji Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12376558601,
+  "lat": 26.9226018,
+  "lon": 75.7994137,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "they offer Thali for 150inr and refill until you are full"
+  }
+},
+{
+  "type": "node",
+  "id": 12376560701,
+  "lat": 26.9241317,
+  "lon": 75.7974973,
+  "tags": {
+    "name": "Muskan Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12379232203,
+  "lat": 26.9184451,
+  "lon": 75.7993150,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Shahar"
+  }
+},
+{
+  "type": "node",
+  "id": 12379294302,
+  "lat": 26.9157191,
+  "lon": 75.7958133,
+  "tags": {
+    "name": "Ratangarh Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12379294402,
+  "lat": 26.9156131,
+  "lon": 75.7959230,
+  "tags": {
+    "amenity": "cafe",
+    "name": "The Little French Home"
+  }
+},
+{
+  "type": "node",
+  "id": 12379294501,
+  "lat": 26.9161718,
+  "lon": 75.7959976,
+  "tags": {
+    "amenity": "cafe",
+    "name": "rooftop"
+  }
+},
+{
+  "type": "node",
+  "id": 12379294701,
+  "lat": 26.9156803,
+  "lon": 75.7959173,
+  "tags": {
+    "amenity": "cafe",
+    "name": "rooftop"
+  }
+},
+{
+  "type": "node",
+  "id": 12395593201,
+  "lat": 26.9161411,
+  "lon": 75.7964509,
+  "tags": {
+    "name": "All Seasons Homestay",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12551042361,
+  "lat": 26.9162665,
+  "lon": 75.8052853,
+  "tags": {
+    "name": "Golden Tulip, Jaipur",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 12595806170,
+  "lat": 26.9418854,
+  "lon": 75.7864866,
+  "tags": {
+    "amenity": "place_of_worship",
+    "name": "shiv mandir",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "node",
+  "id": 12595806171,
+  "lat": 26.9415681,
+  "lon": 75.7882639,
+  "tags": {
+    "leisure": "park",
+    "name": "Green Park"
+  }
+},
+{
+  "type": "node",
+  "id": 12595806172,
+  "lat": 26.9415850,
+  "lon": 75.7874029,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Sonis Cafe"
+  }
+},
+{
+  "type": "node",
+  "id": 12595806176,
+  "lat": 26.9419515,
+  "lon": 75.7860979,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "KIUOLA"
+  }
+},
+{
+  "type": "node",
+  "id": 12595878945,
+  "lat": 26.9343312,
+  "lon": 75.7847819,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "HOspital Kavatai"
+  }
+},
+{
+  "type": "node",
+  "id": 12603793910,
+  "lat": 26.9239909,
+  "lon": 75.8045158,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Jaipur",
+    "addr:district": "jaipur",
+    "addr:housenumber": "11",
+    "addr:street": "Pareek College Road",
+    "dog": "leashed",
+    "leisure": "park",
+    "name": "maidan",
+    "name:en": "XYZ park",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "operator": "Local operator",
+    "operator:type": "community",
+    "smoking": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12734119470,
+  "lat": 26.9154952,
+  "lon": 75.8064548,
+  "tags": {
+    "addr:city": "Jaipur",
+    "amenity": "restaurant",
+    "brewery": "yes;various",
+    "changing_table": "no",
+    "level": "8, Rooftop",
+    "microbrewery": "yes",
+    "name": "Retreat",
+    "reservation": "yes",
+    "smoking": "outside",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13277209679,
+  "lat": 26.9269281,
+  "lon": 75.8070338,
+  "tags": {
+    "amenity": "place_of_worship",
+    "check_date": "2025-11-03",
+    "name": "St Andrew's Church",
+    "name:en": "St Andrew's Church",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 13296710002,
+  "lat": 26.9319385,
+  "lon": 75.7886818,
+  "tags": {
+    "addr:housenumber": "D 219-A",
+    "addr:postcode": "302016",
+    "addr:street": "Bhaskar Marg",
+    "amenity": "restaurant",
+    "internet_access": "wlan",
+    "name": "Kha'Ba bar and kitchen",
+    "website": "http://www.khandelahaveli.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13296712301,
+  "lat": 26.9319878,
+  "lon": 75.7886626,
+  "tags": {
+    "addr:housenumber": "D 219-A",
+    "addr:postcode": "302016",
+    "addr:street": "Bhaskar Marg",
+    "internet_access": "wlan",
+    "name": "Khandela Haveli",
+    "tourism": "hotel",
+    "website": "http://www.khandelahaveli.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13335517601,
+  "lat": 26.9210603,
+  "lon": 75.7972789,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Rajmahal Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 13374238601,
+  "lat": 26.9086334,
+  "lon": 75.8094777,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "indian",
+    "name": "Banana Leaf"
+  }
+},
+{
+  "type": "node",
+  "id": 13406772405,
+  "lat": 26.9252178,
+  "lon": 75.8024530,
+  "tags": {
+    "air_conditioning": "yes",
+    "bar": "no",
+    "building:levels": "3",
+    "check_date": "2025-12-26",
+    "email": "hotelrubyjaipur@gmail.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "mobile": "+91 90010 94000",
+    "name": "Hotel Ruby",
+    "name:en": "Hotel Ruby",
+    "name:hi": "Hotel Ruby",
+    "name:mr": "Hotel Ruby",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+91 90010 94000",
+    "reservation": "required",
+    "rooms": "50+",
+    "smoking": "no",
+    "stars": "4",
+    "tourism": "hotel",
+    "website": "https://www.hotelrubyjaipur.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 13423773617,
+  "lat": 26.9093594,
+  "lon": 75.8086807,
+  "tags": {
+    "amenity": "cafe",
+    "name": "Curious Life Coffee Roasters: RED",
+    "opening_hours": "Mo-Su 07:00-22:00",
+    "phone": "+91 141 403 2456",
+    "website": "https://curiouslifecoffee.com/shop/"
+  }
+},
+{
+  "type": "node",
+  "id": 13423971793,
+  "lat": 26.9211837,
+  "lon": 75.7948487,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Jaipur Adda"
+  }
+},
+{
+  "type": "node",
+  "id": 13602800751,
+  "lat": 26.9252664,
+  "lon": 75.8013217,
+  "tags": {
+    "name": "Laxmi Palace Heritage Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13602800752,
+  "lat": 26.9252124,
+  "lon": 75.8008642,
+  "tags": {
+    "name": "Sugan Niwas palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13602800753,
+  "lat": 26.9262624,
+  "lon": 75.8006584,
+  "tags": {
+    "name": "Mahadev Villa",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 13602800764,
+  "lat": 26.9334687,
+  "lon": 75.7939667,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mr Macchiato"
+  }
+},
+{
+  "type": "node",
+  "id": 13647677301,
+  "lat": 26.9114545,
+  "lon": 75.7890280,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2026-03-14",
+    "name": "Café Auberge"
+  }
+},
+{
+  "type": "node",
+  "id": 14055707026,
+  "lat": 26.9387390,
+  "lon": 75.7838425,
+  "tags": {
+    "air_conditioning": "yes",
+    "alt_name": "Nest By Noir at Bird Park;Nest Café",
+    "amenity": "cafe",
+    "check_date": "2026-07-28",
+    "contact:instagram": "https://www.instagram.com/nest.coffeehouse",
+    "diet:vegetarian": "only",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Nest",
+    "toilets": "separate"
+  }
+},
+{
+  "type": "node",
+  "id": 14055707045,
+  "lat": 26.9185611,
+  "lon": 75.8069380,
+  "tags": {
+    "name": "Hotel Jaisingh Palace",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 14055707051,
+  "lat": 26.9198173,
+  "lon": 75.8053551,
+  "tags": {
+    "check_date": "2026-07-29",
+    "contact:instagram": "https://www.instagram.com/jainiwas_jaipurhotel",
+    "internet_access": "wlan",
+    "internet_access:fee": "customers",
+    "name": "Jai Niwas",
+    "tourism": "hotel",
+    "website": "https://www.jainiwas.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 14055707084,
+  "lat": 26.9184980,
+  "lon": 75.8072435,
+  "tags": {
+    "amenity": "cafe",
+    "brand": "Cafe Coffee Day",
+    "brand:wikidata": "Q5017235",
+    "check_date": "2026-07-27",
+    "cuisine": "coffee_shop",
+    "name": "Cafe Coffee Day",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 14055799382,
+  "lat": 26.9388595,
+  "lon": 75.7839315,
+  "tags": {
+    "name": "Pump House Museum & Cafe",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 14166297494,
+  "lat": 26.9192041,
+  "lon": 75.7958528,
+  "tags": {
+    "addr:floor": "G",
+    "amenity": "cafe",
+    "check_date": "2026-09-07",
+    "cuisine": "tea",
+    "internet_access": "no",
+    "level": "0",
+    "name": "Pink City Treat Cafe",
+    "outdoor_seating": "yes",
+    "payment:cards": "no",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no",
+    "payment:upi": "yes",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 14166310701,
+  "lat": 26.9258995,
+  "lon": 75.7941111,
+  "tags": {
+    "check_date": "2026-09-08",
+    "name": "Hotel Jaipur",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "node",
+  "id": 14191003901,
+  "lat": 26.9212527,
+  "lon": 75.8024309,
+  "tags": {
+    "name": "Hotel Sugandh Retreat",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 82111286,
+  "center": {
+    "lat": 26.9372237,
+    "lon": 75.7973795
+  },
+  "nodes": [
+    956208306,
+    956208307,
+    956208309,
+    956208310,
+    4787492661,
+    956208306
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Subash Nagar Park"
+  }
+},
+{
+  "type": "way",
+  "id": 86547367,
+  "center": {
+    "lat": 26.9123825,
+    "lon": 75.7963192
+  },
+  "nodes": [
+    1005855316,
+    1005855318,
+    1005855324,
+    1005855326,
+    1005855316
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Devi Niketan Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 133268541,
+  "center": {
+    "lat": 26.9046154,
+    "lon": 75.7980146
+  },
+  "nodes": [
+    1466843355,
+    1466843506,
+    1466843547,
+    1466843538,
+    1466843520,
+    1466843505,
+    1466843445,
+    1466843406,
+    1466843367,
+    1466843360,
+    1466843356,
+    1466843355
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Deer Park"
+  }
+},
+{
+  "type": "way",
+  "id": 133268542,
+  "center": {
+    "lat": 26.9057565,
+    "lon": 75.7991988
+  },
+  "nodes": [
+    1466843581,
+    1466843602,
+    1466843606,
+    1466843618,
+    1466843617,
+    1466843609,
+    1466843598,
+    1466843589,
+    1466843561,
+    1466843558,
+    1466843513,
+    1466843478,
+    1466843481,
+    1466843496,
+    1466843581
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Nehru Park",
+    "name:etymology:wikidata": "Q1047"
+  }
+},
+{
+  "type": "way",
+  "id": 133276650,
+  "center": {
+    "lat": 26.9035915,
+    "lon": 75.8028367
+  },
+  "nodes": [
+    1467000174,
+    1467000179,
+    1467000178,
+    1467000177,
+    1467000163,
+    1467000159,
+    1467000158,
+    1467000152,
+    1467000174
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:postcode": "302001",
+    "addr:street": "Bhagwandas Road",
+    "leisure": "park",
+    "name": "Government Secretariat Park"
+  }
+},
+{
+  "type": "way",
+  "id": 213905122,
+  "center": {
+    "lat": 26.9257690,
+    "lon": 75.8026905
+  },
+  "nodes": [
+    2235525587,
+    2235525578,
+    2235525577,
+    2235525580,
+    2235525581,
+    2235525583,
+    2235525584,
+    2235525585,
+    2235525587
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:country": "IN",
+    "addr:state": "RJ",
+    "addr:street": "Pareek College Road",
+    "building": "yes",
+    "email": "info@blueheavenhotelsjaipur.com",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Blue Heaven",
+    "phone": "+91-0141-4050700",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 223785882,
+  "center": {
+    "lat": 26.9237833,
+    "lon": 75.8012971
+  },
+  "nodes": [
+    2326592445,
+    10118675482,
+    2326592447,
+    2326592448,
+    2326592445
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "parking area"
+  }
+},
+{
+  "type": "way",
+  "id": 223785883,
+  "center": {
+    "lat": 26.9237098,
+    "lon": 75.8012964
+  },
+  "nodes": [
+    2326592448,
+    2326592449,
+    10118675483,
+    2326592445,
+    2326592448
+  ],
+  "tags": {
+    "amenity": "cafe",
+    "building": "yes",
+    "name": "parking area near bus stand"
+  }
+},
+{
+  "type": "way",
+  "id": 262856171,
+  "center": {
+    "lat": 26.9306121,
+    "lon": 75.7935776
+  },
+  "nodes": [
+    2685104887,
+    2685104773,
+    2685104844,
+    2685104864,
+    2685104766,
+    2685104903,
+    2685104876,
+    2685104850,
+    2685104862,
+    2685104742,
+    2685104751,
+    2685104803,
+    2685104778,
+    2685104837,
+    2685104816,
+    2685104886,
+    2685104762,
+    2685104757,
+    2685104767,
+    2685104887
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Madho Singh Circle"
+  }
+},
+{
+  "type": "way",
+  "id": 263464909,
+  "center": {
+    "lat": 26.9261320,
+    "lon": 75.7928689
+  },
+  "nodes": [
+    2690849890,
+    2690849761,
+    2690849630,
+    2690849765,
+    2690849742,
+    2690850005,
+    2690849798,
+    2690849965,
+    2690849768,
+    2690849834,
+    2690849858,
+    2690849811,
+    2690850004,
+    2690849986,
+    2690849999,
+    2690849992,
+    2690849998,
+    2690849632,
+    2690849778,
+    2690849890
+  ],
+  "tags": {
+    "alt_name": "Collectorate Circle Park",
+    "alt_name_1": "Candle Theme park",
+    "leisure": "park",
+    "name": "Collectorate Circle Park",
+    "name:en1": "Collectorate Circle"
+  }
+},
+{
+  "type": "way",
+  "id": 263480573,
+  "center": {
+    "lat": 26.9020573,
+    "lon": 75.7924307
+  },
+  "nodes": [
+    2690970367,
+    2690970365,
+    2690970355,
+    2690970357,
+    2690970361,
+    2690970362,
+    2690970367
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "HP",
+    "official_name": "Hindustan Petroleum"
+  }
+},
+{
+  "type": "way",
+  "id": 263767627,
+  "center": {
+    "lat": 26.9127522,
+    "lon": 75.7901045
+  },
+  "nodes": [
+    2694209058,
+    2694209059,
+    2694209032,
+    2694209087,
+    2694209058
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:full": "5, Achrol House, Near Pulia, Civil Lines",
+    "addr:housename": "5 Achrol House",
+    "addr:postcode": "302006",
+    "addr:state": "Rajasthan",
+    "addr:street": "Civil Linea",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "ophthalmology",
+    "name": "Sant Ram Memorial Tandon Eye Centre",
+    "source": "OpenGovernmentData"
+  }
+},
+{
+  "type": "way",
+  "id": 324625546,
+  "center": {
+    "lat": 26.9196139,
+    "lon": 75.7947023
+  },
+  "nodes": [
+    3313360026,
+    3313360027,
+    3313360028,
+    3313360029,
+    3313360030,
+    3313360031,
+    3313360032,
+    3313360033,
+    3313360034,
+    3313360035,
+    3313360036,
+    3313360037,
+    3313360038,
+    3313360039,
+    3313360026
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "brand": "Radisson",
+    "brand:wikidata": "Q1751979",
+    "building": "yes",
+    "building:levels": "7",
+    "check_date": "2026-09-07",
+    "name": "Radisson City Center",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 335334201,
+  "center": {
+    "lat": 26.9216728,
+    "lon": 75.7905021
+  },
+  "nodes": [
+    3424543411,
+    3424543412,
+    3424543413,
+    3424543414,
+    3424543411
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Panchayati Dharamshala",
+    "name:hi": "पंचायती धर्मशाला",
+    "operator": "trust",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 335336946,
+  "center": {
+    "lat": 26.9212036,
+    "lon": 75.7893491
+  },
+  "nodes": [
+    3424565591,
+    3424565592,
+    3424566093,
+    3424566094,
+    3424565591
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Swagatam RTDC Hotel",
+    "name:hi": "स्वागतम आर टी डी सी होटल",
+    "operator": "RTDC, Government of Rajasthan",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 373788670,
+  "center": {
+    "lat": 26.9125412,
+    "lon": 75.7850632
+  },
+  "nodes": [
+    3771996304,
+    3771996309,
+    3771996307,
+    3771996305,
+    3771996308,
+    3771996297,
+    3771996303,
+    3771996314,
+    3771996294,
+    3771996311,
+    3771996291,
+    3771996299,
+    3771996302,
+    3771996306,
+    3771996293,
+    3771996296,
+    3771996295,
+    3771996315,
+    3771996312,
+    3771996300,
+    3771996292,
+    3771996310,
+    3771996290,
+    3771996301,
+    3771996298,
+    3771996313,
+    3771996304
+  ],
+  "tags": {
+    "name": "Jai Mahal Palace",
+    "source": "Bing",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 375734786,
+  "center": {
+    "lat": 26.9170249,
+    "lon": 75.8060430
+  },
+  "nodes": [
+    3790824408,
+    3790824406,
+    3790821946,
+    3790821954,
+    3790824408
+  ],
+  "tags": {
+    "brand": "Golden Tulip",
+    "brand:wikidata": "Q19725996",
+    "name": "Golden Tulip Essentials Hotel",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 375734807,
+  "center": {
+    "lat": 26.9165798,
+    "lon": 75.8090896
+  },
+  "nodes": [
+    3790824185,
+    3790824186,
+    3790824144,
+    3790824156,
+    3790824185
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "brand:wikipedia": "en:Bharat Petroleum",
+    "name": "Bharat Petroleum"
+  }
+},
+{
+  "type": "way",
+  "id": 396925593,
+  "center": {
+    "lat": 26.9223689,
+    "lon": 75.8061050
+  },
+  "nodes": [
+    3997669569,
+    3997669567,
+    3997669565,
+    3997669561,
+    3997669560,
+    3997669564,
+    3997669563,
+    3997669568,
+    3997669566,
+    3997669559,
+    3997669562,
+    3997669569
+  ],
+  "tags": {
+    "addr:street": "Sansar Chandra Road",
+    "building": "yes",
+    "name": "Mandawa Haveli",
+    "phone": "+91 141 4021194",
+    "tourism": "hotel",
+    "website": "https://www.mandawahaveli.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 409834182,
+  "center": {
+    "lat": 26.9160281,
+    "lon": 75.8046949
+  },
+  "nodes": [
+    4117037703,
+    4117037704,
+    4117037705,
+    4117037706,
+    4117037703
+  ],
+  "tags": {
+    "amenity": "marketplace",
+    "name": "Chameliwala Market"
+  }
+},
+{
+  "type": "way",
+  "id": 442860839,
+  "center": {
+    "lat": 26.9042082,
+    "lon": 75.8103246
+  },
+  "nodes": [
+    4405080155,
+    2392658573,
+    4405080156,
+    8069006768,
+    4405080157,
+    4405080158,
+    4405080159,
+    3786305839,
+    3786305850,
+    4405080155
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Central Park"
+  }
+},
+{
+  "type": "way",
+  "id": 459133529,
+  "center": {
+    "lat": 26.9329957,
+    "lon": 75.7889755
+  },
+  "nodes": [
+    4550469462,
+    4550469461,
+    4550469480,
+    4550482698,
+    4550469462
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Kanwar Kanan Park"
+  }
+},
+{
+  "type": "way",
+  "id": 486043964,
+  "center": {
+    "lat": 26.9009215,
+    "lon": 75.7844532
+  },
+  "nodes": [
+    4789464732,
+    4789464731,
+    4789464730,
+    4789464729,
+    4789464732
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "geejgarj park"
+  }
+},
+{
+  "type": "way",
+  "id": 486394266,
+  "center": {
+    "lat": 26.9299180,
+    "lon": 75.7923084
+  },
+  "nodes": [
+    4790108954,
+    4790108955,
+    4790108956,
+    4790108957,
+    4790108958,
+    4790108959,
+    4790108960,
+    4790108961,
+    4790108962,
+    4790108954
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Indoor park"
+  }
+},
+{
+  "type": "way",
+  "id": 520986487,
+  "center": {
+    "lat": 26.9009560,
+    "lon": 75.7839508
+  },
+  "nodes": [
+    5076901072,
+    5284425390,
+    5076901073,
+    5076901074,
+    5076901075,
+    5076901076,
+    5076901077,
+    5284416481,
+    5076901072
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "42",
+    "addr:postcode": "302006",
+    "addr:street": "Geejgarh House",
+    "brand": "Hilton",
+    "brand:wikidata": "Q598884",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/HiltonJaipur",
+    "contact:instagram": "https://www.instagram.com/hiltonjaipur/",
+    "contact:linkedin": "https://www.linkedin.com/company/hilton-jaipur",
+    "contact:youtube": "https://www.youtube.com/c/HiltonJaipur?sub_confirmation=1",
+    "fax": "+91-141-4170001",
+    "internet_access": "wlan",
+    "name": "Hilton Jaipur",
+    "operator": "Hilton",
+    "phone": "+91-141-4170000",
+    "rooms": "179",
+    "smoking": "isolated",
+    "stars": "5",
+    "tourism": "hotel",
+    "website": "https://www.hilton.com/en/hotels/jaighhi-hilton-jaipur/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 562463591,
+  "center": {
+    "lat": 26.9232004,
+    "lon": 75.8043092
+  },
+  "nodes": [
+    5422314484,
+    5422314485,
+    5422314486,
+    5422314487,
+    5422314488,
+    5422314484
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "sri ram colony park"
+  }
+},
+{
+  "type": "way",
+  "id": 676126114,
+  "center": {
+    "lat": 26.9154423,
+    "lon": 75.7793322
+  },
+  "nodes": [
+    6331958486,
+    6331958585,
+    6331958485,
+    6331958186,
+    6331958486
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Hasanpura Public Park"
+  }
+},
+{
+  "type": "way",
+  "id": 754223043,
+  "center": {
+    "lat": 26.8999608,
+    "lon": 75.7924101
+  },
+  "nodes": [
+    7046290862,
+    7046290863,
+    8083908949,
+    7046290864,
+    8083908948,
+    8083908946,
+    8084157846,
+    8084157845,
+    7046290865,
+    7046290862
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "name": "Bharat Petroleum"
+  }
+},
+{
+  "type": "way",
+  "id": 754223044,
+  "center": {
+    "lat": 26.8987368,
+    "lon": 75.7935615
+  },
+  "nodes": [
+    7046290866,
+    7046290867,
+    7046290868,
+    7046290869,
+    7046290866
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "name": "Indian Oil"
+  }
+},
+{
+  "type": "way",
+  "id": 769231823,
+  "center": {
+    "lat": 26.9192378,
+    "lon": 75.7993555
+  },
+  "nodes": [
+    7180717896,
+    7180717897,
+    7180717898,
+    7180717899,
+    7180717900,
+    7180717901,
+    7180717902,
+    7180717903,
+    7180717904,
+    7180717905,
+    7180717906,
+    7180717907,
+    7180717908,
+    7180717909,
+    7180717910,
+    7180717911,
+    7180717912,
+    7180717913,
+    7180717914,
+    7180717915,
+    7180717916,
+    7180717917,
+    7180717918,
+    7180717919,
+    7180717920,
+    7180717921,
+    7180717922,
+    7180717923,
+    7180717896
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:street": "Mirza Ismail Road",
+    "building": "yes",
+    "name": "Ganpati Tower",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 862568917,
+  "center": {
+    "lat": 26.9114145,
+    "lon": 75.7863141
+  },
+  "nodes": [
+    8036475661,
+    8036475662,
+    8036475663,
+    8036475664,
+    8036475661
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Hindustan Petroleum",
+    "brand:wikidata": "Q1619375",
+    "name": "MS HSD Auto Care Center",
+    "official_name": "Hindustan Petroleum",
+    "self_service": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 862568920,
+  "center": {
+    "lat": 26.9115476,
+    "lon": 75.7850606
+  },
+  "nodes": [
+    8036475678,
+    8036475679,
+    8036475680,
+    8036475681,
+    8036475678
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Bharat Petroleum",
+    "brand:wikidata": "Q854826",
+    "brand:wikipedia": "en:Bharat Petroleum",
+    "name": "Bharat Petroleum"
+  }
+},
+{
+  "type": "way",
+  "id": 863276773,
+  "center": {
+    "lat": 26.9388160,
+    "lon": 75.7878589
+  },
+  "nodes": [
+    8041984386,
+    8041984387,
+    8041984388,
+    8041984389,
+    8041984390,
+    8041984386
+  ],
+  "tags": {
+    "amenity": "police",
+    "building": "yes",
+    "name": "Panipech police Station"
+  }
+},
+{
+  "type": "way",
+  "id": 863276777,
+  "center": {
+    "lat": 26.9354229,
+    "lon": 75.7917601
+  },
+  "nodes": [
+    8041984433,
+    8041984434,
+    8041984435,
+    8041984436,
+    8041984437,
+    8041984438,
+    8041984439,
+    8041984440,
+    8041984441,
+    8041984442,
+    8041984443,
+    8041984444,
+    8041984433
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "Pani Pech",
+    "addr:street": "Meera Marg",
+    "building": "yes",
+    "name": "City Plaza Mall",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 867233961,
+  "center": {
+    "lat": 26.9024645,
+    "lon": 75.7879901
+  },
+  "nodes": [
+    8083908967,
+    8083908968,
+    8083908969,
+    8083908971,
+    8083908970,
+    8083908967
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Hotel Shyampuri",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 867257525,
+  "center": {
+    "lat": 26.9014528,
+    "lon": 75.7843985
+  },
+  "nodes": [
+    8084157048,
+    8084157049,
+    8084157050,
+    8084157051,
+    8084157048
+  ],
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Indian Oil",
+    "brand:wikidata": "Q1289348",
+    "brand:wikipedia": "en:Indian Oil Corporation",
+    "name": "Indian Oil"
+  }
+},
+{
+  "type": "way",
+  "id": 867324681,
+  "center": {
+    "lat": 26.9015952,
+    "lon": 75.7739439
+  },
+  "nodes": [
+    8084816109,
+    8084816110,
+    8084816111,
+    8084816112,
+    8084816109
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Shree Baikunth Nath Temple",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "way",
+  "id": 878839178,
+  "center": {
+    "lat": 26.8989040,
+    "lon": 75.7905819
+  },
+  "nodes": [
+    8175876908,
+    8175876909,
+    8175876910,
+    8175876911,
+    8175876912,
+    8175876913,
+    8175876914,
+    8175876908
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "Sudarshanpura park"
+  }
+},
+{
+  "type": "way",
+  "id": 878839185,
+  "center": {
+    "lat": 26.8981645,
+    "lon": 75.7906346
+  },
+  "nodes": [
+    8175893949,
+    8175893950,
+    8175893953,
+    8175893951,
+    8175893952,
+    8175893949
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Shiv Hanuman Mandir",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "way",
+  "id": 983523531,
+  "center": {
+    "lat": 26.9080482,
+    "lon": 75.8052910
+  },
+  "nodes": [
+    9093589787,
+    9093589788,
+    9093589789,
+    9093589790,
+    9093589791,
+    9093589792,
+    9093589793,
+    9093589794,
+    9093589795,
+    9093589796,
+    9093589797,
+    9093589798,
+    9093589799,
+    9093589800,
+    9093589801,
+    9093589802,
+    9093589803,
+    9093589804,
+    9093589805,
+    9093589806,
+    9093589807,
+    9093589808,
+    9093589809,
+    9093589810,
+    9093589811,
+    9093589812,
+    9093589813,
+    9093589814,
+    9093589815,
+    9093589816,
+    9093598617,
+    9093589787
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "statue circle park"
+  }
+},
+{
+  "type": "way",
+  "id": 983523532,
+  "center": {
+    "lat": 26.9072452,
+    "lon": 75.8047404
+  },
+  "nodes": [
+    9093598618,
+    9093598619,
+    9093598620,
+    9093598621,
+    9093598622,
+    9093598623,
+    9093598624,
+    9093598625,
+    9093598626,
+    9093598627,
+    9093598628,
+    9093598629,
+    9093598630,
+    9093598631,
+    9093598632,
+    9093598633,
+    9093598634,
+    9093598635,
+    9093598636,
+    9093598637,
+    9093598638,
+    9093598639,
+    9093598640,
+    9093598641,
+    9093598642,
+    9093598643,
+    9093598644,
+    9093598645,
+    9093598646,
+    9093598647,
+    9093598648,
+    9093598618
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "statue circle park"
+  }
+},
+{
+  "type": "way",
+  "id": 983523533,
+  "center": {
+    "lat": 26.9076966,
+    "lon": 75.8061675
+  },
+  "nodes": [
+    9093598649,
+    9093598650,
+    9093598651,
+    9093598652,
+    9093598653,
+    9093598654,
+    9093598655,
+    9093598656,
+    9093598657,
+    9093598658,
+    9093598659,
+    9093598660,
+    9093598661,
+    9093598662,
+    9093598663,
+    9093598664,
+    9093598665,
+    9093598666,
+    9093598667,
+    9093598668,
+    9093598669,
+    9093598670,
+    9093598671,
+    9093598672,
+    9093598649
+  ],
+  "tags": {
+    "leisure": "park",
+    "name": "statue circle park"
+  }
+},
+{
+  "type": "way",
+  "id": 1093028062,
+  "center": {
+    "lat": 26.9030598,
+    "lon": 75.7789700
+  },
+  "nodes": [
+    10010302092,
+    10010302093,
+    10010302094,
+    10010302095,
+    10010302092
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "yes",
+    "name": "Dakshin Mukhi Hanuman Mandir",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "way",
+  "id": 1241746468,
+  "center": {
+    "lat": 26.9205465,
+    "lon": 75.8040884
+  },
+  "nodes": [
+    11537939270,
+    11537929064,
+    11537939269,
+    11537929068,
+    11537929067,
+    11537939270
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housename": "Behind Amber Tower",
+    "addr:postcode": "302001",
+    "addr:street": "Sansar Chandra Road",
+    "building": "hotel",
+    "email": "info@aryaniwas.com",
+    "name": "Hotel Arya Niwas",
+    "phone": "+919829040549",
+    "tourism": "hotel",
+    "website": "https://www.aryaniwas.com/hotelaryaniwas/"
+  }
+},
+{
+  "type": "way",
+  "id": 1321767516,
+  "center": {
+    "lat": 26.9279546,
+    "lon": 75.7891295
+  },
+  "nodes": [
+    12231107091,
+    12231107092,
+    12231107093,
+    12231107094,
+    12231107091
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "C-20 / B-2",
+    "addr:postcode": "302 016",
+    "addr:street": "Bihari Marg",
+    "building": "yes",
+    "email": "info@umaidmahal.com",
+    "name": "Umaid Mahal",
+    "phone": "+91-141-2201952",
+    "tourism": "hotel",
+    "website": "https://www.umaidmahal.com"
+  }
+},
+{
+  "type": "way",
+  "id": 1445412379,
+  "center": {
+    "lat": 26.9136124,
+    "lon": 75.7958637
+  },
+  "nodes": [
+    13261453157,
+    13261453158,
+    13261453159,
+    13261453160,
+    13261453157
+  ],
+  "tags": {
+    "brand": "Sawai Hospitality",
+    "building": "yes",
+    "name": "Dileep Kothi, Jaipur",
+    "tourism": "hotel",
+    "website": "https://www.sawaihospitality.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1484058557,
+  "center": {
+    "lat": 26.9209506,
+    "lon": 75.8043268
+  },
+  "nodes": [
+    13607591796,
+    13607591797,
+    13607591798,
+    13607591799,
+    13607591796
+  ],
+  "tags": {
+    "building": "yes",
+    "name": "Vijaya Niwas",
+    "tourism": "hotel"
+  }
+},
+{
+  "type": "way",
+  "id": 1545346026,
+  "center": {
+    "lat": 26.9382027,
+    "lon": 75.7838662
+  },
+  "nodes": [
+    14055799421,
+    14055799332,
+    6978714364,
+    7052006609,
+    14055799334,
+    14055799424,
+    14055799321,
+    14055799400,
+    14055799363,
+    14055799313,
+    14055799397,
+    14055799380,
+    14055799354,
+    14055799327,
+    14055799333,
+    14055799367,
+    14055799371,
+    14055799312,
+    14055799392,
+    14055799421
+  ],
+  "tags": {
+    "fixme": "shape guessed",
+    "leisure": "park",
+    "name": "Bird Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1545346029,
+  "center": {
+    "lat": 26.9386308,
+    "lon": 75.7836001
+  },
+  "nodes": [
+    14055799407,
+    14055799314,
+    14055799409,
+    14055799403,
+    14055799407
+  ],
+  "tags": {
+    "amenity": "place_of_worship",
+    "building": "temple",
+    "check_date": "2026-07-28",
+    "name": "Pracheen Mahadev Mandir",
+    "name:en": "Ancient Mahadev Temple",
+    "name:hi": "प्राचीन महाते मंदिर",
+    "name:hi-Latn": "Pracheen Mahadev Mandir",
+    "religion": "hindu"
+  }
+},
+{
+  "type": "relation",
+  "id": 9813769,
+  "center": {
+    "lat": 26.9276628,
+    "lon": 75.7863825
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 705646444,
+      "role": "inner"
+    },
+    {
+      "type": "way",
+      "ref": 263464883,
+      "role": "outer"
+    }
+  ],
+  "tags": {
+    "addr:city": "Jaipur",
+    "addr:housenumber": "E-26",
+    "addr:postcode": "302016",
+    "addr:street": "Durga Marg",
+    "building": "yes",
+    "building:levels": "4",
+    "internet_access": "wlan",
+    "internet_access:fee": "no",
+    "name": "Krishna Palace Hotel",
+    "phone": "+91-9414311252",
+    "tourism": "hotel",
+    "type": "multipolygon",
+    "website": "https://www.krishnapalace.com/"
+  }
+}
+
+  ]
+}

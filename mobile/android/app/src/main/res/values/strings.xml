@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Travel Genie</string>
+    <string name="title_activity_main">Travel Genie</string>
+    <string name="package_name">in.travelgenie.app</string>
+    <string name="custom_url_scheme">in.travelgenie.app</string>
+</resources>

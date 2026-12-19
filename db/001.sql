@@ -1,0 +1,16 @@
+CREATE EXTENSION IF NOT EXISTS postgis;
+CREATE TABLE IF NOT EXISTS accounts(id uuid primary key,email text unique not null,pass text not null,profile jsonb not null default '{}');
+CREATE TABLE IF NOT EXISTS challenges(id uuid primary key,email text,kind text,mac text,pending text,expires bigint,attempts int default 0,created bigint);
+CREATE INDEX IF NOT EXISTS challenge_email on challenges(email,created);
+CREATE TABLE IF NOT EXISTS sessions(id uuid primary key,uid uuid references accounts on delete cascade,digest text,expires bigint);
+CREATE TABLE IF NOT EXISTS places(id text primary key,name text,kind text,point geography(Point,4326),tags jsonb,seen timestamptz default now());
+CREATE INDEX IF NOT EXISTS spatial on places using gist(point);
+CREATE TABLE IF NOT EXISTS cache(id text primary key,body jsonb,expires bigint);
+CREATE TABLE IF NOT EXISTS trips(id uuid primary key,uid uuid references accounts on delete cascade,body jsonb,revision int default 1,share text unique,until bigint);
+CREATE TABLE IF NOT EXISTS favorites(uid uuid references accounts on delete cascade,pid text references places,primary key(uid,pid));
+CREATE TABLE IF NOT EXISTS events(uid uuid references accounts on delete cascade,kind text,feature text,added timestamptz default now());
+CREATE INDEX IF NOT EXISTS history on events(uid,added);
+CREATE TABLE IF NOT EXISTS reviews(id uuid primary key,uid uuid references accounts on delete cascade,pid text references places,stars int check(stars between 1 and 5),body text,photo text,status text default 'pending',added timestamptz default now(),unique(uid,pid));
+CREATE TABLE IF NOT EXISTS votes(uid uuid references accounts on delete cascade,rid uuid references reviews on delete cascade,primary key(uid,rid));
+CREATE TABLE IF NOT EXISTS reports(uid uuid references accounts on delete cascade,rid uuid references reviews on delete cascade,reason text,primary key(uid,rid));
+CREATE TABLE IF NOT EXISTS devices(uid uuid references accounts on delete cascade,token text primary key);
