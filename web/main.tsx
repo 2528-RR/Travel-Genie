@@ -1,3 +1,4 @@
+import {browserIntent,canUseBrowserAI} from "./browserGenie"
 import { createRoot } from "react-dom/client";
 import { useState, useEffect, useRef, lazy, Suspense, useMemo } from "react";
 import {
@@ -121,6 +122,7 @@ function App() {
     queryFn: () => request("session"),
   });
   const user = session.data;
+  const [builtin,Builtin]=useState(false);useEffect(()=>{void canUseBrowserAI().then(Builtin)},[])
   const member = !!user;
   const sources = useQuery({
     queryKey: ["sources"],
@@ -440,7 +442,9 @@ function App() {
     run(async () => {
       try {
         const gps = extra.useGps ? await locate() : extra.gps;
+        const devicePlan=builtin&&sources.data?.provider==='offline'&&!extra.pending?await browserIntent(message,history,trip.points.map(x=>x.name)):undefined
         const result = await request("genie", {
+          devicePlan,
           ...params,
           points: trip.points,
           mode: trip.mode,
@@ -1723,7 +1727,7 @@ function App() {
                       ? "Local language model"
                       : sources.data?.provider === "hosted"
                         ? "AI provider receives chat and place context"
-                        : "Trip planner · no cloud AI"}
+                        : builtin?"Browser AI":"Trip planner · no cloud AI"}
                   </small>
                 </span>
                 {chat.length > 0 && (
@@ -1791,7 +1795,7 @@ function App() {
                   {r.routeLabel && <h3>{r.routeLabel}</h3>}
                   <p>{r.message}</p>
                   {r.model === "offline" && (
-                    <small>Language model unavailable · basic matching</small>
+                    <small>Using place search and route rules</small>
                   )}
                   {r.warning && <small>{r.warning}</small>}
                   {i === 0 && r.gps && (
@@ -2005,3 +2009,5 @@ createRoot(document.getElementById("root")!).render(
     <App />
   </QueryClientProvider>,
 );
+
+

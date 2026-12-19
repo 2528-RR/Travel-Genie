@@ -74,3 +74,4 @@ export async function cleanup() {
     await sql("delete from " + t + " where expires<$1", [Date.now()]);
 }
 await cleanup();
+if(process.env.GENIE_PREPARE==='1'&&db instanceof PGlite)await db.close()

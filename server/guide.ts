@@ -23,13 +23,14 @@ const context = z.object({
   selections: z.record(z.string().max(125), z.string().max(90)).default({}),
   gps: point.optional(),
   pending: intent.optional(),
+  devicePlan:intent.optional().catch(undefined),
   radius: z.number().min(100).max(20000).default(1200),
 });
 export async function interpret(body: unknown, get: Loader) {
   const c = context.parse(body);
   const { plan: p, model } = c.pending
     ? { plan: c.pending, model: engine() }
-    : await understand(c.message, {
+    : c.devicePlan&&engine()==="offline"?{plan:c.devicePlan,model:"browser"}: await understand(c.message, {
         map: c.points.map((p) => p.name),
         mode: c.mode,
         history: c.history,
@@ -487,3 +488,5 @@ export function checkedQuestion(q: unknown) {
     fail("Please shorten the question.");
   return q;
 }
+
+
